@@ -13,6 +13,7 @@
 //   採用        state.success / surface.page     ≥ 4.5
 //   暫定        state.warningText / state.warningBg ≥ 4.5
 //   却下の文字  state.dangerText / surface.page  ≥ 4.5
+//   スライド    slide.color.* の文字と地、面の上の生成り(brand/08-slides.md)
 //   ダーク      dark.* の同じ組
 
 import { contrast } from './color-math.mjs';
@@ -36,6 +37,13 @@ const PAIRS = [
   ['color.state.success', 'color.surface.page', 4.5],
   ['color.state.warningText', 'color.state.warningBg', 4.5],
   ['color.state.dangerText', 'color.surface.page', 4.5],
+  ['slide.color.lead', 'slide.color.ground', 7],
+  ['slide.color.chrome', 'slide.color.ground', 4.5],
+  ['slide.color.chrome', 'slide.color.groundQuiet', 4.5],
+  ['slide.color.title', 'slide.color.groundQuiet', 7],
+  ['color.text.inverse', 'slide.color.humanFace', 4.5],
+  ['color.text.inverse', 'slide.color.partCurrent', 4.5],
+  ['slide.color.humanMark', 'slide.color.groundQuiet', 3],
   ['dark.color.text.primary', 'dark.color.surface.page', 7],
   ['dark.color.text.secondary', 'dark.color.surface.page', 4.5],
   ['dark.color.text.link', 'dark.color.surface.page', 4.5],

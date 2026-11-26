@@ -8,7 +8,7 @@
 
 | 置き場 | 内容 | 正本か生成物か |
 | --- | --- | --- |
-| `brand/` | ブランドブック(基盤・色・書体・語調・用字用語・図・名乗り・運営) | 正本 |
+| `brand/` | ブランドブック(基盤・色・書体・語調・用字用語・図・名乗り・運営・スライド) | 正本 |
 | `tokens/tokens.json` | 設計トークン(W3C Design Tokens 形式のサブセット)。色・書体・寸法 | 正本。唯一の手編集ファイル |
 | `dist/` | トークンの生成物(平坦な JSON、CSS カスタムプロパティ、Tailwind の preset、D2 のテーマ) | 生成物。`npm run build` |
 | `fonts/` | 同梱する書体(BIZ UDPGothic、Noto Sans JP、UDEV Gothic。すべて OFL 1.1) | 正本(外部由来) |
