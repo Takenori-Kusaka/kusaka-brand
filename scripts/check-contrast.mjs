@@ -13,7 +13,7 @@
 //   採用        state.success / surface.page     ≥ 4.5
 //   暫定        state.warningText / state.warningBg ≥ 4.5
 //   却下の文字  state.dangerText / surface.page  ≥ 4.5
-//   スライド    slide.color.* の文字と地、面の上の生成り(brand/08-slides.md)
+//   スライド    slide.color.* の文字と地、面の上の生成り(brand/08-slides.md)。丹の面の上の生成りは 3.0(太字 18pt 以上に限る)
 //   ダーク      dark.* の同じ組
 
 import { contrast } from './color-math.mjs';
@@ -38,20 +38,16 @@ const PAIRS = [
   ['color.state.warningText', 'color.state.warningBg', 4.5],
   ['color.state.dangerText', 'color.surface.page', 4.5],
   ['slide.color.lead', 'slide.color.ground', 7],
-  ['slide.color.text', 'slide.color.surface', 7],
-  ['slide.color.chrome', 'slide.color.ground', 4.5],
-  ['slide.color.kicker', 'slide.color.ground', 4.5],
   ['slide.color.title', 'slide.color.ground', 7],
-  ['slide.color.tableHeadText', 'slide.color.tableHeadFill', 7],
-  ['color.text.inverse', 'slide.color.humanFace', 4.5],
+  ['slide.color.text', 'slide.color.enclosure', 7],
+  ['slide.color.chrome', 'slide.color.ground', 4.5],
+  ['slide.color.chrome', 'slide.color.enclosure', 4.5],
+  ['slide.color.tableHeadText', 'slide.color.ground', 7],
+  ['color.text.inverse', 'slide.color.machineFace', 4.5],
+  ['color.text.inverse', 'slide.color.humanFace', 3],
+  ['slide.color.humanText', 'slide.color.enclosure', 4.5],
   ['slide.color.humanMark', 'slide.color.ground', 3],
-  ['slide.color.bookend.title', 'slide.color.bookend.ground', 7],
-  ['slide.color.bookend.text', 'slide.color.bookend.ground', 7],
-  ['slide.color.bookend.chrome', 'slide.color.bookend.ground', 4.5],
-  ['slide.color.bookend.chrome', 'slide.color.bookend.band', 4.5],
-  ['slide.color.bookend.link', 'slide.color.bookend.band', 4.5],
-  ['slide.color.tableHeadText', 'slide.color.bookend.partCurrent', 7],
-  ['slide.color.bookend.text', 'slide.color.bookend.partDone', 4.5],
+  ['slide.color.gate', 'slide.color.ground', 3],
   ['dark.color.text.primary', 'dark.color.surface.page', 7],
   ['dark.color.text.secondary', 'dark.color.surface.page', 4.5],
   ['dark.color.text.link', 'dark.color.surface.page', 4.5],
