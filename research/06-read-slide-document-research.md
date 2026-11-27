@@ -56,12 +56,36 @@ BDR-0008 の根拠。Duarte の Slidedocs(電子書籍の全文)と、4 つの�
 - 【未検証】伝えることの種類(主張・比較・手順・構造・数値・要旨)ごとにページの型を並べた、権威のある資料は見つからなかった。08 の 5.1 の表は自前
 - 【事実】グリッドの古典(Müller-Brockmann、Bringhurst)と slide:ology、Minto のピラミッド原則は、保護の無い電子版が見つからなかった。この調査では読んでいない
 
+## 7. 2 冊の本(2026-11-27 に読んだ範囲)
+
+**Alley『The Craft of Scientific Presentations』第 2 版(3 章の一部と 4 章)**
+
+- 【事実】題は、その枚の主張を述べる文にし、2 行まで、左上から左揃えで書く。本文は証拠(写真・図面・図・グラフ・式・短い表)で支え、語は要るときだけ使う。箇条書きは項目のつながりを見せないので避ける
+- 【事実】題を主張の文で書くことは、作る側にも効く。主張を書くと、要る証拠が見える。チャレンジャー号の打ち上げ前夜の資料は、題に主張が無く、本文が肝心の関係(気温と O リングの損傷)を示していなかった、と著者は読む
+- 【事実】著者らの聞き取りでは、1〜2 行の文の塊はほぼ全員が読み、それより長い塊は半数以上が読まなかった。並べる項目・引き出し線・表の行と列は 2〜4 にする
+- 【事実】要素の間の余白は、端の余白より役に立つ。図は見る順に並べる。グラフの外枠のように意味を運ばない線は引かない
+- 【事実】話の範囲を広げるほど深さは浅くなる。若い研究者は、かけた手間の割合で発表を配分しがちで、聞き手が要ることの割合で配分していない
+- 【事実】この指針は、話す場で映す補助としてのスライドを前提にしている。配る資料にするなら、二次的な詳細をノートのページに足す、と著者は書く
+- 【推論】読むスライド文書では、話し手が口で足す分を誰も足さない。二次的な詳細の置き場は、ノートではなく参照資料の枚か本文になる。「語は要るときだけ」をそのまま持ち込むと足りなくなるので、主張と証拠の組は保ち、文は「読ませる説明」の型に分ける
+
+**Williams『The Non-Designer's Design Book』第 4 版(1〜6 章)**
+
+- 【事実】配置の原則は 4 つ。近接(関係のあるものを近づけて 1 つの塊にする)、整列(どの要素もほかの要素と見えない線でつなぐ)、反復(同じ要素を繰り返して全体を 1 つにまとめる)、コントラスト(違うものは、はっきり違える)
+- 【事実】目を細めて、目が止まる回数を数える。3〜5 を超えるなら、まとめられるものを探す。あきを全部同じにすると、関係が見えなくなる
+- 【事実】整列を 1 枚の中で混ぜない。中央揃えから離れる。余白をおそれない
+- 【未検証】実務家の経験則で、実験の裏づけは示されていない。著者の経歴と採用の実績も確かめていない
+- 【推論】反復(骨組みをそろえる)と、型を伝えることの種類で変えること(08 の 5.1)は矛盾しない。骨組みがそろっているから、本文の領域の型の違いが伝わる
+
+2 冊とも、7 章より後(色、書体、話し方)は読んでいない。
+
 ## 出典
 
 - Duarte, N. (2014). Slidedocs. https://www.duarte.com/resources/guides-tools/slidedocs-ebook/
 - Kosslyn, S. M., Kievit, R. A., Russell, A. G. & Shephard, J. M. (2012). https://pmc.ncbi.nlm.nih.gov/articles/PMC3398435
 - Garner, J. & Alley, M. (2013). https://www.ijee.ie/articles/Vol29-6/23_ijee2791ns.pdf
 - Tversky, B. (2011). https://www.tc.columbia.edu/faculty/bt2158/faculty-profile/files/2011_Tversky_VisualizingThoughts.pdf
+- Alley, M. (2013). The Craft of Scientific Presentations: Critical Steps to Succeed and Critical Errors to Avoid, 2nd ed. Springer
+- Williams, R. (2014). The Non-Designer's Design Book, 4th ed. Peachpit Press
 - Larkin, J. H. & Simon, H. A. (1987). Why a diagram is (sometimes) worth ten thousand words. Cognitive Science 11, 65–99
 - W3C. Requirements for Japanese Text Layout. https://www.w3.org/TR/jlreq/
 - 小林潤平ほか。日本語の行の長さと読む速さ・眼の動き。https://cir.nii.ac.jp/crid/1390846637104169856
