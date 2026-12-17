@@ -43,3 +43,15 @@ test('SVG の占位子の置換と、補助ラベルを除いた最小フォン�
   assert.strictEqual(smallestFontSize(svg), 38);
   assert.throws(() => substitute('{{color.nope}}', flat));
 });
+
+test('スライドの文字の大きさは最小(10.5pt)以上、帯は上から順に並ぶ', () => {
+  const flat = resolveRefs(flatten(loadTokens()));
+  const min = flat['slide.fontSize.min'];
+  assert.strictEqual(min, 10.5);
+  for (const [k, v] of Object.entries(flat)) if (k.startsWith('slide.fontSize.')) assert.ok(v >= min, `${k} = ${v}`);
+  const z = ['kickerY', 'titleY', 'leadY', 'bodyTop', 'bodyBottom', 'refsRuleY', 'refsY', 'footerY'].map((k) => flat[`slide.zone.${k}`]);
+  for (let i = 1; i < z.length; i++) assert.ok(z[i] > z[i - 1], `slide.zone の ${i} 番目が前より下にない`);
+  assert.ok(flat['slide.zone.footerY'] < flat['slide.canvas.height']);
+  const g = flat['slide.grid.contentWidth'];
+  assert.ok(Math.abs(flat['slide.grid.marginX'] + g - 12.7) < 1e-9);
+});
