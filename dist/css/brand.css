@@ -117,6 +117,10 @@
   --kb-slide-fontSize-chrome: 10.5;
   --kb-slide-fontSize-min: 10.5;
   --kb-slide-fontSize-onHumanFaceMin: 18;
+  --kb-slide-text-sentenceChars: 20;
+  --kb-slide-text-lineMultiple: 1.25;
+  --kb-slide-text-itemGap: 0.95;
+  --kb-slide-text-sentenceMin: 14;
   --kb-slide-density-chunksMax: 4;
   --kb-slide-density-notesMax: 2;
   --kb-slide-density-charsMax: 350;
